@@ -31,7 +31,9 @@ A full-stack web application for browsing trending movies using The Movie Databa
 
 2. Install backend dependencies:
    ```bash
+   cd server
    npm install
+   cd ..
    ```
 
 3. Install frontend dependencies:
@@ -50,7 +52,7 @@ A full-stack web application for browsing trending movies using The Movie Databa
 
 1. Start the backend server:
    ```bash
-   node server.js
+   node server/server.js
    ```
    The server will run on `http://localhost:3002`.
 
